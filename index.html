@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sapna Furniture & Home Decore — Luxury Furniture Kot Addu</title>
+<meta name="description" content="Sapna Furniture & Home Decore, GT Road near UBL Bank Kot Addu. Luxury sofas, beds, dining, foam & home decor.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}body{font-family:Poppins,sans-serif;background:#0b0b10;color:#f5efe4;overflow-x:hidden}
+a{color:inherit;text-decoration:none}header{position:fixed;top:0;width:100%;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(10,10,16,.72);backdrop-filter:blur(14px);border-bottom:1px solid #c9a24b55}
+.logo{font-family:'Playfair Display',serif;font-size:26px;color:#e8c877}.logo span{color:#fff;font-size:13px;display:block;letter-spacing:3px}
+nav a{margin:0 12px;font-size:14px}nav a:hover{color:#e8c877}.btn{background:linear-gradient(135deg,#c9a24b,#f0d48a);color:#111;padding:12px 24px;border-radius:30px;font-weight:700;border:0;cursor:pointer;display:inline-block}
+.btn2{border:1px solid #c9a24b;padding:11px 22px;border-radius:30px;display:inline-block}
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;padding:120px 5% 60px}
+.hero .bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1800&q=80') center/cover;animation:zoom 18s ease-in-out infinite alternate}
+.hero .bg:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,10,.92),rgba(5,5,10,.35))}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12) translateX(-2%)}}
+#particles{position:absolute;inset:0;pointer-events:none}.hero-in{position:relative;max-width:720px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(42px,7vw,84px);line-height:1.05}.hero h1 em{color:#e8c877}
+.hero p{margin:20px 0;font-size:18px;color:#ddd}.stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}.stats b{font-size:30px;color:#e8c877;display:block}
+section{padding:80px 5%}h2{font-family:'Playfair Display',serif;font-size:42px;text-align:center}h2 em{color:#e8c877}.sub{text-align:center;color:#bbb;margin:10px auto 40px;max-width:650px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{background:linear-gradient(160deg,#171722,#101018);border:1px solid #c9a24b33;border-radius:20px;overflow:hidden;transition:.4s;transform-style:preserve-3d}
+.card:hover{transform:translateY(-8px) rotateX(3deg) rotateY(-3deg);border-color:#c9a24b;box-shadow:0 24px 50px #000a}
+.card img{width:100%;height:210px;object-fit:cover}.card .p{padding:18px}.price{color:#e8c877;font-weight:700;font-size:19px}.old{text-decoration:line-through;color:#888;font-size:14px}
+.cat{position:relative;height:260px;border-radius:20px;overflow:hidden;cursor:pointer}.cat img{width:100%;height:100%;object-fit:cover;transition:.6s}.cat:hover img{transform:scale(1.12)}
+.cat h3{position:absolute;bottom:16px;left:18px;font-family:'Playfair Display',serif;font-size:28px;text-shadow:0 2px 12px #000}
+.tabs{text-align:center;margin-bottom:30px}.tabs button{background:#171722;color:#eee;border:1px solid #c9a24b55;padding:10px 20px;border-radius:25px;margin:4px;cursor:pointer}.tabs button.on{background:#c9a24b;color:#111;font-weight:700}
+input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #444;background:#14141e;color:#fff;margin:6px 0}
+.review{padding:26px}.stars{color:#e8c877;font-size:20px}
+details{background:#14141e;border:1px solid #c9a24b33;border-radius:14px;padding:18px;margin:10px auto;max-width:820px}summary{cursor:pointer;font-weight:600}
+.owner{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}.owner .card{padding:32px;text-align:center}.avatar{width:110px;height:110px;border-radius:50%;margin:auto;background:linear-gradient(135deg,#c9a24b,#6b4e12);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:42px;color:#fff}
+footer{background:#07070c;padding:50px 5%;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;border-top:1px solid #c9a24b44}
+.wa{position:fixed;bottom:22px;right:22px;background:#25d366;color:#fff;padding:15px 20px;border-radius:40px;font-weight:700;z-index:60;box-shadow:0 10px 30px #0008}
+#admin{display:none;background:#0e0e16;border-top:3px solid #c9a24b}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}@media(max-width:800px){.admin-grid{grid-template-columns:1fr}nav{display:none}}
+.reveal{opacity:0;transform:translateY(36px);transition:.8s}.reveal.show{opacity:1;transform:none}
+</style></head><body>
+<header><div class="logo">Sapna<span>FURNITURE & HOME DECORE</span></div>
+<nav><a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Products</a><a href="#reviews">Reviews</a><a href="#blog">Blog</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<button class="btn" onclick="toggleAdmin()">Admin</button></header>
+
+<div class="hero" id="home"><div class="bg"></div><canvas id="particles"></canvas><div class="hero-in">
+<p style="color:#e8c877;letter-spacing:4px">KOT ADDU KA APNA LUXURY FURNITURE</p>
+<h1>Ghar ko dein <em>Shahi</em> andaaz</h1>
+<p>Luxury sofas, royal beds, dining sets, foam & home decor — 35 saal ke tajurbe ke saath, Sapna Furniture & Home Decore, GT Road near UBL Bank, Kot Addu.</p>
+<a class="btn" href="#products">Collection Dekhein</a> <a class="btn2" href="https://wa.me/923318009893">WhatsApp Order</a>
+<div class="stats"><div><b>35+</b>Saal Tajurba</div><div><b>5000+</b>Khush Customers</div><div><b>2006</b>Foam Roots</div><div><b>4.9★</b>Customer Rating</div></div>
+</div></div>
+
+<section id="categories" class="reveal"><h2>Shop by <em>Room</em></h2><p class="sub">Har kamre ke liye mukammal luxury collection</p><div class="grid" id="cats"></div></section>
+
+<section id="products" class="reveal"><h2>Hamari <em>Collection</em></h2><p class="sub">Demo products — asal listing admin panel se add/edit ho sakti hai</p>
+<div class="tabs" id="tabs"></div>
+<input id="search" placeholder="🔍 Search: sofa, bed, gadda, dining..." oninput="render()" style="max-width:520px;display:block;margin:0 auto 28px">
+<div class="grid" id="plist"></div></section>
+
+<section class="reveal"><h2>Kyoon <em>Sapna?</em></h2><p class="sub">Trust, quality aur service — ek hi jagah</p><div class="grid">
+<div class="card review"><h3>🛋️ Premium Quality</h3><p>Mazboot lakdi, behtreen foam aur fine finishing — har piece check karke.</p></div>
+<div class="card review"><h3>🎨 Custom Order</h3><p>Apna size, color aur design — order par tayyar karwayein.</p></div>
+<div class="card review"><h3>🚚 Home Delivery</h3><p>Kot Addu aur gird-o-nawah mein mehfooz delivery.</p></div>
+<div class="card review"><h3>🤝 35 Saal Bharosa</h3><p>Raheem ud Din sahab ki rehnumai mein naslon ka aitmaad.</p></div></div></section>
+
+<section id="reviews" class="reveal"><h2>Customers <em>Kya Kehte Hain</em></h2><p class="sub">Asal kharidaron ke reviews</p><div class="grid" id="rlist"></div></section>
+
+<section class="reveal"><h2>Owner & <em>CEO ka Paigham</em></h2><p class="sub">Sapna khandan ki taraf se</p><div class="owner">
+<div class="card"><div class="avatar">R</div><h3 style="margin:14px">Raheem ud Din</h3><p style="color:#e8c877">Owner — Sapna Group of Industries</p>
+<p style="margin:14px">"35 saal se hamara ek hi usool hai: jo cheez apne ghar ke liye pasand na ho, wo customer ko nahi dete. Aap ka bharosa hi hamari asal daulat hai."</p>
+<a class="btn" href="tel:03336005865">📞 0333-6005865</a></div>
+<div class="card"><div class="avatar">A</div><h3 style="margin:14px">Muhammad Adeel</h3><p style="color:#e8c877">CEO — Sapna Furniture & Home Decore</p>
+<p style="margin:14px">"Hum purani riwayat ko modern luxury ke saath jod rahe hain — taake har ghar khoobsurat bhi ho aur aaram-deh bhi. Aaiye, chai hamari taraf se!"</p>
+<a class="btn" href="https://wa.me/923318009893">📞 0331-8009893</a></div></div></section>
+
+<section id="blog" class="reveal"><h2>Furniture <em>Blog</em></h2><p class="sub">Ghar sajane ke mashware</p><div class="grid" id="blist"></div></section>
+
+<section id="faq" class="reveal"><h2>Aksar <em>Sawal</em></h2><p class="sub">FAQ</p><div id="faqs"></div></section>
+
+<section id="contact" class="reveal"><h2>Showroom <em>Visit Karein</em></h2><p class="sub">Sapna Furniture & Home Decore, GT Road near UBL Bank, Kot Addu, Punjab<br>
+Winter: 9am–7pm · Summer: 8:30am–8pm</p>
+<div style="text-align:center"><a class="btn" href="https://www.google.com/maps/search/Sapna+Furniture+GT+Road+Kot+Addu">📍 Google Maps Directions</a>
+<a class="btn2" href="tel:03318009893">Call: 0331-8009893</a></div></section>
+
+<section id="admin"><h2>Admin <em>Panel / Editor</em></h2><p class="sub">Listing add, edit, delete — changes isi browser mein save hoti hain (demo). Password: sapna123</p>
+<div id="loginBox" style="max-width:380px;margin:auto"><input type="password" id="pwd" placeholder="Admin password"><button class="btn" style="width:100%" onclick="login()">Login</button></div>
+<div id="panel" style="display:none" class="admin-grid">
+<div><h3>Product Add / Edit</h3><input id="f_id" type="hidden"><input id="f_name" placeholder="Product name">
+<select id="f_cat"><option>Sofa</option><option>Bed</option><option>Dining</option><option>Foam</option><option>Decor</option><option>Kids</option></select>
+<input id="f_price" type="number" placeholder="Price PKR"><input id="f_img" placeholder="Image URL (khali = default)">
+<textarea id="f_desc" placeholder="Description"></textarea>
+<button class="btn" onclick="saveProduct()">Save Product</button> <button class="btn2" onclick="resetDemo()">Demo Data Reset</button></div>
+<div><h3>Current Listings</h3><div id="alist"></div></div></div></section>
+
+<footer><div><div class="logo">Sapna</div><p>Furniture & Home Decore<br>GT Road near UBL Bank, Kot Addu</p></div>
+<div><h4>Contact</h4><p>Owner: Raheem ud Din<br>0333-6005865<br>CEO: Muhammad Adeel<br>0331-8009893</p></div>
+<div><h4>Quick Links</h4><p><a href="#products">Products</a><br><a href="#reviews">Reviews</a><br><a href="#blog">Blog</a><br><a href="#faq">FAQ</a></p></div>
+<div><h4>Timings</h4><p>Winter 9am–7pm<br>Summer 8:30am–8pm</p></div></footer>
+<a class="wa" href="https://wa.me/923318009893">💬 WhatsApp</a>
+
+<script>
+const IMG={sofa:'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80',bed:'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900&q=80',dining:'https://images.unsplash.com/photo-1617806118233-18e1de247200?w=900&q=80',chair:'https://images.unsplash.com/photo-1592078615290-033ee584e267?w=900&q=80',decor:'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80',kids:'https://images.unsplash.com/photo-1596461404969-9ae70a2830c1?w=900&q=80',foam:'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80',living:'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900&q=80'};
+const DEMO=[
+{id:1,name:'Royal Velvet Sofa Set 7-Seater',cat:'Sofa',price:185000,img:IMG.sofa,desc:'Premium velvet, solid wood frame, high-density foam.'},
+{id:2,name:'Luxury King Bed with Side Tables',cat:'Bed',price:145000,img:IMG.bed,desc:'Upholstered headboard, storage option available.'},
+{id:3,name:'Marble Top Dining Set 6-Chair',cat:'Dining',price:165000,img:IMG.dining,desc:'Italian marble top, velvet chairs, gold legs.'},
+{id:4,name:'Accent Armchair — Emerald',cat:'Sofa',price:42000,img:IMG.chair,desc:'Statement chair for living room corner.'},
+{id:5,name:'Orthopedic Foam Mattress',cat:'Foam',price:38500,img:IMG.foam,desc:'High-density foam, kamar dard ke liye behtreen support.'},
+{id:6,name:'Kids Single Bed — Cartoon Theme',cat:'Kids',price:48000,img:IMG.kids,desc:'Safe edges, mazboot frame, bachon ki pasand.'},
+{id:7,name:'Modern Living Room Set',cat:'Decor',price:225000,img:IMG.living,desc:'Complete look: sofa, table, decor styling.'},
+{id:8,name:'Decor Corner — Lamp & Table',cat:'Decor',price:28000,img:IMG.decor,desc:'Ghar ke kone ko luxury touch dein.'}];
+let products=JSON.parse(localStorage.getItem('sapna_products')||'null')||DEMO;
+let filter='All';
+const CATS=[['Living Room',IMG.living],['Bedroom',IMG.bed],['Dining',IMG.dining],['Kids Room',IMG.kids],['Foam & Mattress',IMG.foam],['Home Decor',IMG.decor]];
+document.getElementById('cats').innerHTML=CATS.map(c=>`<div class="cat" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})"><img src="${c[1]}"><h3>${c[0]}</h3></div>`).join('');
+const REVIEWS=[['Ahmed Raza, Kot Addu','Sofa set liya tha, quality aur finishing dono kamaal. Delivery bhi waqt par mili.'],['Fatima Bibi, Muzaffargarh','Bed aur gadda dono behtreen. Raheem sahab khud guide karte hain, bohat bharosa hai.'],['Usman Ghani, Layyah','Dining set dekh kar mehman hairan reh gaye. Price ke hisab se luxury feel.']];
+document.getElementById('rlist').innerHTML=REVIEWS.map(r=>`<div class="card review"><div class="stars">★★★★★</div><p style="margin:12px 0">"${r[1]}"</p><b>${r[0]}</b></div>`).join('');
+const BLOGS=[['Sofa kharidte waqt 7 cheezein zaroor check karein','Foam density, frame ki lakdi aur kapre ki quality — mukammal guide.',IMG.sofa],['Chhote kamre ko bara dikhane ke furniture tricks','Halke rang, sahi size aur smart storage se kamra khula lagega.',IMG.living],['Gadda (foam) kaun sa best hai? Density guide','Kam density vs high density — kamar ke liye sahi intekhab.',IMG.foam]];
+document.getElementById('blist').innerHTML=BLOGS.map(b=>`<div class="card"><img src="${b[2]}"><div class="p"><h3>${b[0]}</h3><p>${b[1]}</p></div></div>`).join('');
+const FAQ=[['Kya custom order banta hai?','Ji haan, size, color aur design aap ki pasand par tayyar hota hai. WhatsApp par rabta karein.'],['Delivery kahan tak hoti hai?','Kot Addu aur aas paas ke ilaqon mein home delivery available hai.'],['Payment kaise karni hai?','Cash aur bank transfer dono options hain. Advance order par confirm hota hai.'],['Showroom timings kya hain?','Winter 9am–7pm, Summer 8:30am–8pm. GT Road near UBL Bank, Kot Addu.']];
+document.getElementById('faqs').innerHTML=FAQ.map(f=>`<details><summary>${f[0]}</summary><p style="margin-top:10px">${f[1]}</p></details>`).join('');
+function renderTabs(){const cs=['All',...new Set(products.map(p=>p.cat))];document.getElementById('tabs').innerHTML=cs.map(c=>`<button class="${c==filter?'on':''}" onclick="filter='${c}';render()">${c}</button>`).join('')}
+function render(){renderTabs();const q=(document.getElementById('search').value||'').toLowerCase();
+const list=products.filter(p=>(filter=='All'||p.cat==filter)&&(p.name+' '+p.cat).toLowerCase().includes(q));
+document.getElementById('plist').innerHTML=list.map(p=>`<div class="card"><img src="${p.img||IMG.sofa}"><div class="p"><small style="color:#e8c877">${p.cat}</small><h3>${p.name}</h3><p>${p.desc||''}</p><p class="price">Rs ${Number(p.price).toLocaleString()}</p><a class="btn" style="margin-top:10px" href="https://wa.me/923318009893?text=${encodeURIComponent('Assalam o Alaikum, mujhe '+p.name+' ki maloomat chahiye')}" target="_blank">WhatsApp par Poochhein</a></div></div>`).join('')||'<p>Koi product nahi mila.</p>';
+renderAdmin();}
+function save(){localStorage.setItem('sapna_products',JSON.stringify(products))}
+function toggleAdmin(){const a=document.getElementById('admin');a.style.display=a.style.display=='block'?'none':'block';a.scrollIntoView({behavior:'smooth'})}
+function login(){if(document.getElementById('pwd').value=='sapna123'){document.getElementById('loginBox').style.display='none';document.getElementById('panel').style.display='grid';renderAdmin()}else alert('Ghalat password')}
+function renderAdmin(){const el=document.getElementById('alist');if(!el)return;el.innerHTML=products.map(p=>`<div style="display:flex;justify-content:space-between;padding:10px;border-bottom:1px solid #333"><span>${p.name} — Rs ${Number(p.price).toLocaleString()}</span><span><button onclick="editP(${p.id})">✏️</button> <button onclick="delP(${p.id})">🗑️</button></span></div>`).join('')}
+function editP(id){const p=products.find(x=>x.id==id);f_id.value=p.id;f_name.value=p.name;f_cat.value=p.cat;f_price.value=p.price;f_img.value=p.img||'';f_desc.value=p.desc||''}
+function delP(id){if(confirm('Delete karein?')){products=products.filter(p=>p.id!=id);save();render()}}
+function saveProduct(){const id=f_id.value?+f_id.value:Date.now();const p={id,name:f_name.value,cat:f_cat.value,price:+f_price.value,img:f_img.value||IMG.sofa,desc:f_desc.value};
+if(!p.name||!p.price)return alert('Name aur price lazmi hai');
+const i=products.findIndex(x=>x.id==id);i>=0?products[i]=p:products.unshift(p);save();render();f_id.value='';alert('Save ho gaya!')}
+function resetDemo(){products=DEMO;save();render()}
+render();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('show')));document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cv=document.getElementById('particles'),ctx=cv.getContext('2d');let W,H,ps=[];
+function rs(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight}rs();addEventListener('resize',rs);
+for(let i=0;i<70;i++)ps.push({x:Math.random()*2000,y:Math.random()*1000,r:Math.random()*2.2+.4,s:Math.random()*.5+.15});
+(function anim(){ctx.clearRect(0,0,W,H);ctx.fillStyle='rgba(232,200,119,.75)';ps.forEach(p=>{p.y-=p.s;if(p.y<0){p.y=H;p.x=Math.random()*W}ctx.beginPath();ctx.arc(p.x%W,p.y,p.r,0,7);ctx.fill()});requestAnimationFrame(anim)})();
+</script></body></html>
